@@ -1,4 +1,4 @@
-"""Generates sample.fasta: a synthetic 12 kb sequence with known ORFs and EcoRI sites."""
+
 import random
 from analyzer import CODON_TABLE
 
