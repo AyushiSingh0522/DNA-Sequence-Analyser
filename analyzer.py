@@ -1,4 +1,4 @@
-"""DNA Sequence Analyzer: FASTA parsing, stats, ORFs, motifs, GC plot."""
+
 import argparse
 import sys
 
